@@ -1,5 +1,6 @@
 "use client";
 
+// 天気アプリ（教材2-5デモ: NEXT_PUBLIC_ のキーがブラウザに焼き込まれる）
 import { useState } from "react";
 
 // 主要都市（表示名 → OpenWeatherMap への問い合わせ名）
